@@ -1,5 +1,37 @@
 # Components
 
+## Dialog box
+
+The dialog box can be imported in from `components`, it just needs to be included in the scope of the return of the component you wish to have the dialog box. 
+
+Prerequisites: 
+- Need to setup a state variable for the dialog open status (recommended to call it `dialogOpen` with a change function called `setDialogOpen`)
+- The function of what to do on accept
+- The function of what to do on decline 
+- The title and message the dialog box should show
+
+Implementation:
+
+Import from components
+
+```js
+import { DialogBox } from "../../../../components";
+```
+
+Using the following JSX object:
+
+```jsx
+<DialogBox
+	title={"title goes here"}
+	message={"Dialog message goes here?"}
+	onAccept={onAcceptFunction}
+	onDecline={onDeclineFunction}
+	isOpen={dialogOpen}
+	toggleOpen={setDialogOpen(!dialogOpen)}
+/>
+```
+
+An example of how this has been implemented can be found in [RecipeHeaderMenu](https://github.com/MatthewNobes/recipe-book/blob/master/src/features/ViewRecipe/RecipeHeader/RecipeHeaderMenu/RecipeHeaderMenu.js)
 
 ## Toast notifications 
 
