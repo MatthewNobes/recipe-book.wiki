@@ -41,7 +41,7 @@ The routes have been updated to comply with these new rules as follows:
 - `/login` login page, previously `/Login`
 - `/add` add recipe page
 - `/edit/:recipeID` edit a recipe form
-- `/category/:categoryID` view all recipes in a category, previously `/category/:category`
+- `/category/:category` view all recipes in a category, category name is passed in rather than the id
 - `/view/:recipeID` view a recipe, previously `/ViewRecipe/:recipeID`
 - `/admin` admin home page, previously `Admin`
 - `/admin/units` units administration page, previously `/Admin/UnitsAdmin`
